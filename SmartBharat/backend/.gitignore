@@ -1,0 +1,32 @@
+# ========================
+# Build output
+# ========================
+target/
+*.class
+*.jar
+*.war
+
+# ========================
+# Maven wrapper
+# ========================
+.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# IDE files
+# ========================
+.idea/
+*.iml
+.eclipse/
+.vscode/
+
+# ========================
+# Sensitive configuration (NEVER commit real secrets)
+# ========================
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
